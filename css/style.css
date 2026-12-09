@@ -1,0 +1,927 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #353535;
+    font-family: "Exo 2", sans-serif;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fondo negro solo para títulos h2 */
+main h2,
+#reto-indomable h2 {
+    background: #000;
+    color: #FFF;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: url(../imagenes/Photoshop/Mesa\ de\ trabajo\ 1.png) lightgray 50% / cover no-repeat;
+}
+
+header nav {
+    background-color:rgba(0, 0, 0, 0.50);
+    display: flex;
+    padding: 0 30px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    position: fixed;
+    height: 4.5rem;
+}
+
+header nav img {
+    width: 192px;
+    height: 115px;
+    aspect-ratio: 192/115;
+    object-fit: contain;
+}
+
+header nav #Botones-nav {
+    display: flex;
+    align-items: center;
+    align-content: center;
+    gap: 40px 40px;
+    flex-wrap: wrap;
+}
+
+header nav #Botones-nav a,
+header nav #boton-nav-contactanos a {
+    color: #FFF;
+    text-decoration: none;
+}
+header nav #boton-nav-contactanos{
+        display: flex;
+    padding: 10px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+}
+header nav #boton-nav-contactanos  #contacto-btn{
+    display: flex;
+    padding: 10px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: #000;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+header nav #boton-nav-contactanos #Menu-btn{
+    color: #FFF;
+    font-size: 40px;
+    display: none;
+}
+
+header #header-content {
+    display: flex;
+    min-height: 750px;
+    padding: 40px 30px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px;
+    width: 100%;
+}
+
+header #header-content h1 {
+    margin: 0;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    font-family: "Strike Fighter Laser", "Exo 2", sans-serif;
+    font-size: clamp(36px, 5vw, 64px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    background: linear-gradient(90deg, #000 0%, #006C90 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header #header-content #Contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 40px 129px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+header #header-content #Contenido #contenido-1,
+header #header-content #Contenido #contenido-2 {
+    display: flex;
+    min-width: 280px;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    flex: 1 1 310px;
+}
+
+header #header-content #Contenido #contenido-1 p,
+header #header-content #Contenido #contenido-2 p {
+    width: 100%;
+    color: #000;
+    font-family: "Exo 2", sans-serif;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+header #header-content #Contenido #contenido-1 a {
+    text-decoration: none;
+    display: flex;
+    padding: 8px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #F00 0%, #353535 100%);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    color: white;
+}
+
+header #header-content #Contenido #contenido-2 a {
+    display: flex;
+    padding: 8px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #0AAA32 0%, #044414 100%);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+    color: white;
+}
+
+/* vineta */
+main #Encabezado {
+    display: flex;
+    padding: 20px 30px;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+    border-left: 1px solid #000;
+    background: #0B0B0B;
+}
+
+main #Encabezado #e1,
+main #Encabezado #e2,
+main #Encabezado #e3 {
+    display: flex;
+    min-height: 82px;
+    align-items: center;
+    gap: 16px;
+}
+
+main #Encabezado #e1 img {
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+main #Encabezado #e2 img,
+main #Encabezado #e3 img {
+    width: 78px;
+    height: 78px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+main #Encabezado p {
+    margin: 0;
+    color: #FFF;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: clamp(24px, 3vw, 40px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+/* seccion sobre nosotros */
+main #sobre-nosotros {
+    display: flex;
+    padding: 40px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    background: #0B0B0B;
+}
+
+main #sobre-nosotros #informacion-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+}
+
+main #sobre-nosotros #informacion-principal h2 {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main #sobre-nosotros #padre-informacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 24px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+main #sobre-nosotros #padre-informacion #comunidad-abierta,
+main #sobre-nosotros #padre-informacion #respeto-por-la-naturaleza,
+main #sobre-nosotros #padre-informacion #pasion-por-el-terreno {
+    display: flex;
+    width: 260px;
+    min-height: 465px;
+    padding: 24px 16px;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    border-radius: 35px;
+    background: #353535;
+}
+
+main #sobre-nosotros #padre-informacion img {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+main #sobre-nosotros #padre-informacion .p1 {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main #sobre-nosotros #padre-informacion .p2 {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* inicio seccion imagenes de referencias */
+main #imagenes-referencia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 12px;
+    padding: 20px 30px;
+    width: 100%;
+    flex-wrap: wrap;
+    background-color: #0B0B0B;
+}
+
+main #imagenes-referencia img {
+    width: 170px;
+    height: 238px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* que vas a vivir */
+main #que-vas-a-vivir {
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    background: #0B0B0B;
+}
+
+main #que-vas-a-vivir #texto-principal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+main #que-vas-a-vivir #texto-principal h2 {
+    margin: 0;
+    flex: 1 1 auto;
+    font-family: "Strike Fighter Laser", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
+
+main #que-vas-a-vivir p {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+main #que-vas-a-vivir #componente-hover {
+    display: flex;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 16px;
+    width: 100%;
+    flex-wrap: wrap;
+    border-radius: 25px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+main #que-vas-a-vivir #componente-hover #primer-hover,
+main #que-vas-a-vivir #componente-hover #segundo-hover,
+main #que-vas-a-vivir #componente-hover #tercer-hover {
+    display: flex;
+    max-width: 430px;
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+main #que-vas-a-vivir #componente-hover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+main #que-vas-a-vivir #componente-hover > div:hover img {
+    transform: scale(1.05);
+}
+
+/* video */
+main #video {
+    width: 100%;
+    padding: 10px 30px;
+}
+
+main #video video {
+    display: block;
+    width: 100%;
+    max-height: 70vh;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#reto-indomable {
+    display: flex;
+    min-height: 61px;
+    padding: 10px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+}
+
+#reto-indomable h2 {
+    margin: 0;
+    font-family: "Strike Fighter Laser", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#reto-indomable-componente {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    background: #7F0E0E;
+}
+
+#reto-indomable-componente #dia-1-3 {
+    display: flex;
+    padding: 0 10px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 24px 80px;
+    width: 100%;
+    flex-wrap: wrap;
+    background: #0B0B0B;
+}
+
+#reto-indomable-componente #dia-1-3 div {
+    display: flex;
+    min-height: 91px;
+    padding: 20px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 180px;
+}
+
+#reto-indomable-componente #dia-1-3 div p {
+    margin: 0;
+    color: #FFF;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: clamp(28px, 3vw, 40px);
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#reto-indomable-componente #contenido-dias {
+    display: flex;
+    padding: 20px 30px;
+    align-items: center;
+    align-content: center;
+    gap: 24px;
+    width: 100%;
+    flex-wrap: wrap;
+    background: #0B0B0B;
+}
+
+#reto-indomable-componente #contenido-dias #dia-1 {
+    display: flex;
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 1 320px;
+}
+
+#reto-indomable-componente #contenido-dias #dia-1 p {
+    margin: 0;
+    white-space: pre-line;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: clamp(20px, 2.2vw, 32px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+#reto-indomable-componente #contenido-dias #imagen-1 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* carrusel */
+#carrusel {
+    display: flex;
+    padding: 28px 30px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    background: #000;
+}
+
+#carrusel h2 {
+    margin: 0;
+    width: 100%;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#carrusel .textos-experiencias-santos p {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+#carrusel .imagenes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+#carrusel .imagenes #imagen-1,
+#carrusel .imagenes #imagen-2 {
+    max-width: 396px;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 30px;
+    opacity: 0.75;
+}
+
+#carrusel .imagenes #imagen-3 {
+    max-width: 480px;
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* patrocinadores */
+#patrocinadores {
+    display: flex;
+    width: 100%;
+    min-height: 360px;
+    padding: 30px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    overflow: hidden;
+}
+
+#patrocinadores h2 {
+    margin: 0;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#patrocinadores #imagenes-patrocinadores {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+#patrocinadores #imagenes-patrocinadores img {
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+/* uniforme */
+#uniforme {
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+#uniforme h2 {
+    margin: 0;
+    width: 100%;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#uniforme #primer-texto-uniforme {
+    display: flex;
+    padding: 0 10px;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+#uniforme #primer-texto-uniforme p {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#uniforme #primer-texto-uniforme .p2,
+#uniforme #primer-texto-uniforme .p5 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#uniforme #primer-texto-uniforme ul {
+    margin: 0;
+    padding-left: 28px;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+#uniforme #imagenes-uniforme {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    gap: 32px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+#uniforme #imagenes-uniforme img {
+    max-width: 460px;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+/* galeria */
+.galeria-imagenes {
+    width: 100%;
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(255, 0, 0, 0.50) 29.33%, rgba(0, 0, 0, 0.50) 51.92%, rgba(255, 0, 0, 0.50) 75%, rgba(0, 0, 0, 0.50) 100%);
+}
+
+.galeria-imagenes h2 {
+    margin: 0;
+    width: 100%;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.galeria-imagenes #informacion {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.galeria-imagenes .etapas {
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.galeria-imagenes img {
+    max-width: 720px;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+/* formulario */
+#formulario-de-inscripcion {
+    width: 100%;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: #0B0B0B;
+}
+
+#formulario-de-inscripcion h2 {
+    margin: 0;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+}
+
+#formulario-de-inscripcion #InputBox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+}
+
+#formulario-de-inscripcion input {
+    flex: 1 1 240px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background: #1c1c1c;
+    color: #FFF;
+    font-family: "Exo 2", sans-serif;
+    font-size: 16px;
+}
+/* Footer */
+#footer {
+    width: 100%;
+    background: #000;
+    color: #FFF;
+    border-top: 3px solid #F00;
+    padding: 50px 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-marca img {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-col h3 {
+    margin: 0;
+    font-family: "Strike Fighter Halftone", "Exo 2", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #FFF;
+}
+
+.footer-col p {
+    margin: 0;
+    font-family: "Exo 2", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #CCC;
+}
+
+.footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-col ul a {
+    color: #CCC;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-col ul a:hover {
+    color: #F00;
+    padding-left: 6px;
+}
+
+.footer-redes {
+    display: flex;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.footer-redes a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #1c1c1c;
+    color: #FFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.footer-redes a:hover {
+    background: #F00;
+    transform: translateY(-3px);
+}
+
+.footer-btn {
+    align-self: flex-start;
+    margin-top: 6px;
+    padding: 10px 22px;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #F00 0%, #353535 100%);
+    color: #FFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.footer-bottom {
+    width: 100%;
+    border-top: 1px solid #222;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 14px;
+    color: #888;
+}
+@media(max-width:913px){
+header nav #boton-nav-contactanos #Menu-btn{
+    display: inline-block;
+    }
+    header nav #Botones-nav{
+    width: 50%;
+    position: absolute;
+    top: 100%;
+    right: -50%;
+    background: #000;
+    align-items: center;
+    }
+    header nav #Botones-nav.active{
+        right: -.5%;
+        transition: all .4s ease-in-out;
+    }
+    header nav #Botones-nav a{
+        color: white;
+        display: flex;
+        flex-direction: column;
+        margin: 1.5rem;
+        padding: .5rem;
+        font-size: 2rem;
+}
+}
